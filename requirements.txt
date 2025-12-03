@@ -1,0 +1,10 @@
+flask
+numpy
+scipy
+librosa
+soundfile
+joblib
+pybullet
+pygame
+pyttsx3
+matplotlib
